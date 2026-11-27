@@ -1,0 +1,8 @@
+# 빌드 시 생성/다운로드되는 항목 (저장소에서 제외)
+/dl/
+/build_dir/
+/staging_dir/
+/bin/
+/tmp/
+/logs/
+*.o
