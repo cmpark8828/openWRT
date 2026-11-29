@@ -1,8 +1,8 @@
 # 빌드 시 생성/다운로드되는 항목 (저장소에서 제외)
-/dl/
-/build_dir/
-/staging_dir/
-/bin/
-/tmp/
-/logs/
+/BPI-R4-Pro-4E/dl/
+/BPI-R4-Pro-4E/build_dir/
+/BPI-R4-Pro-4E/staging_dir/
+/BPI-R4-Pro-4E/bin/
+/BPI-R4-Pro-4E/tmp/
+/BPI-R4-Pro-4E/logs/
 *.o
